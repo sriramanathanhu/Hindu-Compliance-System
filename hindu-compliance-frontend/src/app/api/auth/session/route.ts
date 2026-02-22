@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
 import { getSession } from '@/lib/auth';
 
+export const dynamic = 'force-dynamic';
+
 /**
  * GET /api/auth/session
  * Returns current session data
@@ -14,7 +16,7 @@ export async function GET() {
     }
 
     // Don't send refresh token to client
-    const { refresh_token, ...clientSession } = session;
+    const { refresh_token: _refresh_token, ...clientSession } = session;
 
     return NextResponse.json({ session: clientSession });
   } catch (error) {

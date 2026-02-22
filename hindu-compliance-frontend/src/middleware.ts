@@ -13,7 +13,7 @@ const PROTECTED_ROUTES = ['/dashboard'];
 const AUTH_ROUTES = ['/auth/sign-in'];
 
 // Public routes (no authentication required)
-const PUBLIC_ROUTES = ['/', '/about', '/contact'];
+// const PUBLIC_ROUTES = ['/', '/about', '/contact'];
 
 /**
  * Check if session cookie exists

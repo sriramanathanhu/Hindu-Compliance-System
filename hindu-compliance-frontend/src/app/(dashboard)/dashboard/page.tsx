@@ -18,7 +18,7 @@ export default function DashboardPage() {
             Compliance Status
           </h2>
           <p className="text-neutral-600">
-            View and manage your temple's compliance certifications.
+            View and manage your temple&apos;s compliance certifications.
           </p>
           <p className="text-sm text-neutral-500 mt-4">Coming soon in Phase 2</p>
         </div>
